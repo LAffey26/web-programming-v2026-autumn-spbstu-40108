@@ -1,3 +1,5 @@
+import React from 'react';
+
 const KEYPAD_BUTTONS = [
   {id: 'clear', label: 'C', kind: 'utility', testId: 'calculator-clear'},
   {
