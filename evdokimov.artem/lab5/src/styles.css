@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  color: #f4f1ea;
+  background-color: #11110f;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+button {
+  font: inherit;
+}
+
+.calculator-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px 16px;
+}
+
+.calculator-card {
+  width: min(100%, 360px);
+  padding: 24px;
+  border: 1px solid #383831;
+  border-radius: 22px;
+  background-color: #1b1b18;
+  box-shadow: 0 20px 50px rgb(0 0 0 / 0.45);
+}
+
+.calculator-title {
+  margin: 0 0 16px;
+  font-size: 24px;
+}
+
+.calculator-screen {
+  padding: 14px 16px;
+  border: 1px solid #2e2e28;
+  border-radius: 14px;
+  background-color: #11110f;
+}
+
+.calculator-expression {
+  min-height: 20px;
+  color: #9e9b90;
+  font-family: ui-monospace, monospace;
+  font-size: 14px;
+  text-align: right;
+}
+
+.calculator-display {
+  display: block;
+  overflow: hidden;
+  font-family: ui-monospace, monospace;
+  font-size: 38px;
+  font-weight: 600;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.calculator-keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.calculator-key {
+  min-height: 54px;
+  border: 1px solid #3a3a33;
+  border-radius: 12px;
+  color: #f4f1ea;
+  background-color: #292923;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.calculator-key:hover {
+  background-color: #3a3a31;
+}
+
+.calculator-key:focus-visible {
+  outline: 3px solid #d7f45b;
+  outline-offset: 2px;
+}
+
+.calculator-key-utility {
+  color: #d7f45b;
+  background-color: #22221c;
+}
+
+.calculator-key-operator {
+  border-color: #d7f45b;
+  color: #11110f;
+  background-color: #d7f45b;
+}
+
+.calculator-key-operator:hover {
+  background-color: #e4ff7c;
+}
+
+.calculator-key-equals,
+.calculator-key-active {
+  border-color: #f4f1ea;
+  color: #11110f;
+  background-color: #f4f1ea;
+}
+
+.calculator-key-wide {
+  grid-column: span 2;
+}
